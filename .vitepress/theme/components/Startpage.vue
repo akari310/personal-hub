@@ -4,6 +4,7 @@ import ClockWeather from './ClockWeather.vue'
 import TopNav from './TopNav.vue'
 import SettingsPanel from './SettingsPanel.vue'
 import QuickLinks from './QuickLinks.vue'
+import RepoPanel from './RepoPanel.vue'
 </script>
 
 <template>
@@ -19,6 +20,7 @@ import QuickLinks from './QuickLinks.vue'
     </div>
     
     <SettingsPanel />
+    <RepoPanel />
   </div>
 </template>
 
@@ -174,11 +176,13 @@ import QuickLinks from './QuickLinks.vue'
   font-weight: 600;
   font-size: 0.85rem;
   text-decoration: none;
+  cursor: pointer;
   transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
   box-sizing: border-box;
 }
 
-.hub-btn:hover {
+.hub-btn:hover,
+.hub-btn.hub-btn-active {
   background: rgba(255, 255, 255, 0.2);
   border-color: rgba(255, 255, 255, 0.3);
   color: #fff;

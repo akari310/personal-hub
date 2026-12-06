@@ -5,6 +5,7 @@ export const showLinks = ref(typeof localStorage !== 'undefined' ? localStorage.
 export const githubToken = ref(typeof localStorage !== 'undefined' ? localStorage.getItem('gh_admin_token') || '' : '')
 export const isAdmin = ref(!!githubToken.value)
 export const showSettingsPanel = ref(false)
+export const showRepoPanel = ref(false)
 
 if (typeof window !== 'undefined') {
   watch(showWeather, (val) => localStorage.setItem('showWeather', val.toString()))
