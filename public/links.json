@@ -10,6 +10,10 @@
     "icon": "📧"
   },
   {
+    "name": "Photos",
+    "url": "https://photos.google.com/"
+  },
+  {
     "name": "ATK HUB",
     "url": "https://hub.atk.pro/"
   },
@@ -31,10 +35,6 @@
     "name": "ChatGPT",
     "url": "https://chat.openai.com",
     "icon": "🤖"
-  },
-  {
-    "name": "Photos",
-    "url": "https://photos.google.com/"
   },
   {
     "name": "Valorant Stats",
