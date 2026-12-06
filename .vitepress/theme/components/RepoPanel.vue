@@ -21,6 +21,15 @@ const repos = [
     liveUrl: 'https://greasyfork.org/scripts/576162',
     liveLabel: 'Greasy Fork',
   },
+  {
+    name: 'TikTok Streak Keeper',
+    slug: 'akari310/tiktok-streak-keeper',
+    description: 'Lightweight Playwright TikTok streak bot with O(n) inbox pass, GitHub Actions & Pages status dashboard.',
+    icon: '/assets/img/tiktok-streak-logo.png',
+    repoUrl: 'https://github.com/akari310/tiktok-streak-keeper',
+    liveUrl: 'https://akari310.github.io/tiktok-streak-keeper/',
+    liveLabel: 'Dashboard',
+  },
 ]
 
 function onKeydown(e) {
@@ -163,6 +172,28 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
   display: flex;
   flex-direction: column;
   gap: 14px;
+  max-height: min(62vh, 410px);
+  overflow-y: auto;
+  padding-right: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(203, 166, 247, 0.35) transparent;
+}
+
+.repo-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.repo-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.repo-list::-webkit-scrollbar-thumb {
+  background: rgba(203, 166, 247, 0.35);
+  border-radius: 999px;
+}
+
+.repo-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(203, 166, 247, 0.65);
 }
 
 .repo-card {
