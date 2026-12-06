@@ -22,11 +22,6 @@
     "url": "https://music.youtube.com"
   },
   {
-    "name": "Twitter",
-    "url": "https://twitter.com",
-    "icon": "🐦"
-  },
-  {
     "name": "YouTube",
     "url": "https://youtube.com",
     "icon": "📺"
@@ -39,5 +34,10 @@
   {
     "name": "Valorant Stats",
     "url": "https://tracker.gg/valorant"
+  },
+  {
+    "name": "Twitter",
+    "url": "https://twitter.com",
+    "icon": "🐦"
   }
 ]
