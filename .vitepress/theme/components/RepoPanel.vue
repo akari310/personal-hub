@@ -30,6 +30,15 @@ const repos = [
     liveUrl: 'https://akari310.github.io/tiktok-streak-keeper/',
     liveLabel: 'Dashboard',
   },
+  {
+    name: 'Limusic iOS',
+    slug: 'akari310/limusic-ios',
+    description: 'SwiftUI & Kotlin Multiplatform YouTube Music client for iOS with anonymous InnerTube playback.',
+    icon: '/assets/img/limusic-logo.png',
+    repoUrl: 'https://github.com/akari310/limusic-ios',
+    liveUrl: 'https://github.com/akari310/limusic-ios/actions/workflows/ios.yml',
+    liveLabel: 'iOS Builds',
+  },
 ]
 
 function onKeydown(e) {
