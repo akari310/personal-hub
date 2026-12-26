@@ -149,7 +149,11 @@ async function editLink() {
   if (!newName.value || !newUrl.value) return alert('Name and URL are required')
   
   const updatedLinks = [...links.value]
-  updatedLinks[editingIndex.value] = { name: newName.value, url: newUrl.value }
+  updatedLinks[editingIndex.value] = {
+    ...links.value[editingIndex.value],
+    name: newName.value,
+    url: newUrl.value,
+  }
   
   const success = await saveLinksToGithub(updatedLinks, `Edit link ${newName.value}`)
   if (success) {
@@ -214,7 +218,7 @@ onMounted(() => {
            @dragenter.prevent
            @drop="onDrop($event, index)">
         <a :href="link.url" :target="isEditMode ? '_self' : '_blank'" class="bento-card" :class="{ 'edit-mode-active': isEditMode }" @click="handleLinkClick($event, link, index)">
-          <img :src="`https://www.google.com/s2/favicons?domain=${link.url}&sz=128`" :alt="link.name" class="bento-icon-img" />
+          <img :src="link.icon && link.icon.startsWith('/') ? link.icon : `https://www.google.com/s2/favicons?domain=${link.url}&sz=128`" :alt="link.name" class="bento-icon-img" />
           <span class="bento-name">{{ link.name }}</span>
         </a>
         

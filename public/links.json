@@ -22,6 +22,11 @@
     "url": "https://music.youtube.com"
   },
   {
+    "name": "Lossless Music",
+    "url": "https://music.akari.nx.kg/",
+    "icon": "/assets/img/lossless-music-logo.svg"
+  },
+  {
     "name": "YouTube",
     "url": "https://youtube.com",
     "icon": "📺"
