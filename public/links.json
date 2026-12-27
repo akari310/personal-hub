@@ -27,6 +27,11 @@
     "icon": "/assets/img/lossless-music-logo.svg"
   },
   {
+    "name": "Mực Manga",
+    "url": "https://read.akari.nx.kg/",
+    "icon": "/assets/img/muc-read-logo.svg"
+  },
+  {
     "name": "YouTube",
     "url": "https://youtube.com",
     "icon": "📺"
